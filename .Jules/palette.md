@@ -1,0 +1,1 @@
+## 2025-02-14 - Icon-Only Accessibility Learning\n**Learning:** Icon-only elements such as navigation toggles and social links need explicit `aria-label` attributes to be accessible for screen readers.\n**Action:** Applied `aria-label` directly on elements rather than relying on empty sr-only span classes or ignoring them.
